@@ -1,0 +1,138 @@
+SMALLSCALE · NEL ALUMNI GROWTH SERIES
+Sent by Allies for Community Business
+{{newsletter_edition}} · Issue {{issue_number}}, {{edition_month}} {{edition_year}}
+
+View this edition in your browser: {{view_in_browser_url}}
+
+================================================================
+
+YOUR NEXT CHAPTER STARTS NOW.
+
+You've completed NEL, but your business growth journey is just getting
+started. We're here to help you build on what you've learned, stay
+connected and turn your next business goals into action.
+
+Open My Growth Builder: https://www.smallscale.app/growth-builder
+
+----------------------------------------------------------------
+
+IN THIS EDITION
+  01  Your business growth support is already covered
+  02  Five moves to make this month
+  03  Choose a focus for where you are today
+  04  This month's growth challenge
+
+----------------------------------------------------------------
+
+YOUR BUSINESS GROWTH SUPPORT IS ALREADY COVERED.
+
+As an NEL {{cohort_name}} graduate, you have complimentary access to
+Smallscale Growth Builder for one year. Use it to establish your next
+goals, identify growth opportunities and build a plan around your
+evolving business needs.
+
+Open My Growth Builder: https://www.smallscale.app/growth-builder
+
+----------------------------------------------------------------
+
+FIVE MOVES TO MAKE THIS MONTH
+Take them in any order, or just start with one.
+
+01. REVISIT YOUR BUSINESS GOALS
+    Turn what you learned during NEL into your next business
+    milestones. Identify what you want to accomplish over the next
+    30, 60 and 90 days.
+    Update My Goals: https://www.smallscale.app/my-profile/traction-wizard/
+
+02. IDENTIFY WHAT YOU NEED TO GROW
+    Are you looking for more customers, funding, new expertise or
+    business partners? Update your growth needs so you can better
+    identify relevant resources and opportunities.
+    Update My Growth Needs: https://www.smallscale.app/growth-builder
+
+03. MAKE YOUR BUSINESS EASIER TO DISCOVER
+    Refresh your business profile, products, services and business
+    description so potential customers and partners understand what
+    you offer.
+    Update My Business Profile: https://www.smallscale.app/my-profile/
+
+04. STAY CONNECTED WITH YOUR NEL COMMUNITY
+    Continue building relationships with fellow entrepreneurs,
+    experts and trusted business organizations. Your cohort may be
+    one of your most valuable resources as your business grows.
+    Explore My Network: https://www.smallscale.app/verified-network/
+
+05. DISCOVER AND SHARE OPPORTUNITIES
+    Explore relevant business opportunities, potential
+    collaborations and resources. Have an opportunity that could
+    benefit another entrepreneur? Share it with your network.
+    Explore Opportunities: https://www.smallscale.app/opportunities/
+
+----------------------------------------------------------------
+
+WHAT'S YOUR BIGGEST PRIORITY RIGHT NOW?
+Pick the one that matches where your business is today.
+
+  FIND MORE CUSTOMERS
+    Strengthen your business visibility and discover new
+    opportunities.
+    Get started: https://www.smallscale.app/search/
+
+  ACCESS CAPITAL
+    Clarify your funding needs and prepare for financing
+    conversations.
+    Get started: {{priority_capital_url}}
+
+  BUILD MY GROWTH TEAM
+    Identify the expertise and support you need to move forward.
+    Get started: {{priority_team_url}}
+
+  STRENGTHEN MY BUSINESS
+    Set goals and address challenges in your day-to-day
+    operations.
+    Get started: https://www.smallscale.app/my-profile/traction-wizard/
+
+----------------------------------------------------------------
+
+TURN ONE GOAL INTO ACTION.
+This month, we challenge you to:
+  [ ] {{challenge_step_1}}
+  [ ] {{challenge_step_2}}
+  [ ] {{challenge_step_3}}
+
+Start with one goal. Small steps create meaningful progress.
+
+Take the Next Step: https://www.smallscale.app/growth-builder/roadmap/
+
+----------------------------------------------------------------
+
+YOU DON'T HAVE TO GROW ALONE.
+
+Whether you're navigating a new challenge, exploring funding or figuring
+out your next move, A4CB remains part of your support network.
+
+Connect with A4CB: https://a4cb.loanwell.com/
+
+================================================================
+
+Here's to your continued growth.
+
+Allies for Community Business
+Neighborhood Entrepreneurship Lab
+
+----------------------------------------------------------------
+
+Smallscale is the growth platform for the Neighborhood Entrepreneurship
+Lab, sent to you by Allies for Community Business.
+
+a4cb.org: https://a4cb.org/
+Smallscale: https://www.smallscale.app/
+Email: {{contact_email}}   Phone: {{contact_phone}}
+{{mailing_address}}
+
+You are receiving this edition because you are a graduate of the
+Neighborhood Entrepreneurship Lab, {{cohort_name}}.
+
+Email preferences: {{email_preferences_url}}
+Unsubscribe: {{unsubscribe_url}}
+(c) {{copyright_year}} Allies for Community Business. All rights reserved.
