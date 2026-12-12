@@ -1,6 +1,5 @@
 SMALLSCALE · NEL ALUMNI GROWTH SERIES
 Sent by Allies for Community Business
-{{newsletter_edition}} · Issue {{issue_number}}, {{edition_month}} {{edition_year}}
 
 View this edition in your browser: {{view_in_browser_url}}
 
@@ -57,9 +56,9 @@ Take them in any order, or just start with one.
     Update My Business Profile: https://www.smallscale.app/my-profile/
 
 04. STAY CONNECTED WITH YOUR NEL COMMUNITY
-    Continue building relationships with fellow entrepreneurs,
-    experts and trusted business organizations. Your cohort may be
-    one of your most valuable resources as your business grows.
+    Continue building relationships with fellow entrepreneurs and
+    trusted business organizations. Your cohort may be one of your
+    most valuable resources as your business grows.
     Explore My Network: https://www.smallscale.app/verified-network/
 
 05. DISCOVER AND SHARE OPPORTUNITIES
@@ -77,15 +76,6 @@ Pick the one that matches where your business is today.
     Strengthen your business visibility and discover new
     opportunities.
     Get started: https://www.smallscale.app/search/
-
-  ACCESS CAPITAL
-    Clarify your funding needs and prepare for financing
-    conversations.
-    Get started: {{priority_capital_url}}
-
-  BUILD MY GROWTH TEAM
-    Identify the expertise and support you need to move forward.
-    Get started: {{priority_team_url}}
 
   STRENGTHEN MY BUSINESS
     Set goals and address challenges in your day-to-day
