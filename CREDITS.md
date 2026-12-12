@@ -1,37 +1,42 @@
 # Image credits and licences
 
-## Photography — illustrative stand-ins
+## Photography
 
-All six photographs are **public domain** (CC0 or Public Domain Mark). No attribution is legally
-required and no usage fee applies, which is why they were chosen over licensed stock.
+### Supplied through the Figma design (the three in the live email)
 
-They are **illustrative stand-ins, not NEL participants.** None of the people shown is affiliated with
-A4CB, the Neighborhood Entrepreneurship Lab, or Smallscale. Nothing in either newsletter identifies them
-as participants. Replace them with photography of A4CB's own entrepreneurs as soon as that is available —
-real cohort photography will serve the brief's "authentic and candid" direction far better than any
-stock image can.
+These three come from the Figma source frames `18517:34544` and `18517:34750`, placed there by the
+design owner. They were exported from the file rather than sourced by me.
 
-| File | Subject | Licence | Source |
-|---|---|---|---|
-| `photos/alumni-hero@2x.jpg` | Shop owner taking stock behind the counter | Public Domain Mark | flickr.com/photos/57698407@N00/53598807829 |
-| `photos/alumni-planning@2x.jpg` | Entrepreneur writing at her desk | CC0 | stocksnap.io/photo/woman-working-VR6GFV0ZO9 |
-| `photos/alumni-community@2x.jpg` | Vendors and customers at a public market | Public Domain Mark (USDA) | flickr.com/photos/41284017@N08/24215489758 |
-| `photos/expert-hero@2x.jpg` | Two people working side by side | CC0 | stocksnap.io/photo/coworker-working-QEUHCFGQNP |
-| `photos/expert-impact@2x.jpg` | Speaker sharing guidance with a room | Public Domain Mark (USDA) | flickr.com/photos/41284017@N08/22933447306 |
-| `photos/expert-network@2x.jpg` | Market vendors and visitors talking | Public Domain Mark (USDA) | flickr.com/photos/41284017@N08/38037043622 |
+| File | Subject | Figma image hash |
+|---|---|---|
+| `photos/alumni-hero@2x.jpg` | Shop owner seated at a table in her retail space | `9324473564144a8b…` |
+| `photos/alumni-planning@2x.jpg` | Entrepreneur planning with a notebook and laptop | `bb085abf83bd55b8…` |
+| `photos/alumni-community@2x.jpg` | Business owners working together at a community session | `176a7e8e42fac8b9…` |
+
+Each was centre-cropped to the display aspect ratio, matching Figma's own `FILL` scale mode with a
+default (identity) image transform, then saved at 2x: 1280x640, 1116x560 and 1116x480.
+
+**Licence and model releases are not established here.** I did not source these images and cannot
+state their rights status. Before sending to a list, confirm with A4CB that the photography is
+licensed for email use and that any identifiable people have released their likeness. If these are
+A4CB's own photographs of real entrepreneurs, also confirm those entrepreneurs agreed to appear in
+alumni communications.
+
+### Public-domain stand-ins (no longer in the live email)
+
+Still in the folder because the capability editions and the expert series reference them. All are
+CC0 or Public Domain Mark, so no attribution is required, and all are illustrative: nobody shown is
+an NEL participant.
+
+| File | Licence | Source |
+|---|---|---|
+| `photos/gb-progress@2x.jpg` | Public Domain Mark (USDA) | flickr.com/photos/41284017@N08/37358624234 |
+| `photos/opp-hero@2x.jpg` | CC0 | flickr.com/photos/71401718@N00/6231890399 |
+| `photos/expert-hero@2x.jpg` | CC0 | stocksnap.io/photo/coworker-working-QEUHCFGQNP |
+| `photos/expert-impact@2x.jpg` | Public Domain Mark (USDA) | flickr.com/photos/41284017@N08/22933447306 |
+| `photos/expert-network@2x.jpg` | Public Domain Mark (USDA) | flickr.com/photos/41284017@N08/38037043622 |
 
 Sourced via the Openverse API, filtered to `license=pdm,cc0`.
-
-### Where the stand-ins fall short of the brief
-
-Honest gaps, so the replacement brief is clear:
-
-- **No Chicago imagery.** None of the public-domain pool is identifiably Chicago.
-- **Industry mix is narrow.** Food, retail and market businesses are covered; manufacturing, creative
-  and professional services are not.
-- **The expert hero is an approximation.** The brief asks for an advisor and owner in conversation *in
-  the entrepreneur's business environment*. The best public-domain option shows two people working side
-  by side — which does carry the intended partnership rather than hierarchy, but not the setting.
 
 ## Icons — authored for this project
 

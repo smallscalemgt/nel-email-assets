@@ -11,7 +11,8 @@ icons/    line icons, 2x PNG on a tinted circle, plus editable SVG sources
 *.svg     editable logo sources
 ```
 
-Licensing and provenance for every photograph is in `CREDITS.md`. All photography is
-public domain (CC0 or Public Domain Mark) and is illustrative: the people shown are not
-NEL participants. Logos are the property of their respective owners and appear here in
-those owners' own communications.
+Licensing and provenance for every photograph is in `CREDITS.md`. The three photographs
+used in the live email were supplied through the Figma design file; their licence and any
+model releases are for A4CB to confirm. The remaining photographs are public-domain
+stand-ins. Logos are the property of their respective owners and appear here in those
+owners' own communications.
